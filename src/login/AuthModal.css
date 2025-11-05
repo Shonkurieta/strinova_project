@@ -1,0 +1,108 @@
+/* Стиль для модального окна */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.5s ease-in-out;
+    z-index: 2;
+}
+  
+.modal {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 420px;  /* Увеличена ширина модального окна */
+    animation: slideUp 0.5s ease-out;  /* Плавный подъём */
+    box-sizing: border-box;
+}
+  
+.modal h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+  
+.modal input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+  
+.modal button {
+    width: 100%;
+    padding: 10px;
+    background-color: #FF5722;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+  
+.modal button:hover {
+    background-color: #E64A19;
+}
+  
+.close-modal {
+    margin-top: 10px;
+    background-color: transparent;
+    color: #FF5722;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+  
+.close-modal:hover {
+    text-decoration: underline;
+}
+  
+/* Анимации для модального окна */
+@keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+}
+  
+@keyframes slideUp {
+    0% {
+      transform: translateY(50px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+}
+
+/* Стили для переключения между авторизацией и регистрацией */
+.toggle-auth {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.toggle-auth span {
+  color: #FF5722;
+  cursor: pointer;
+}
+
+.toggle-auth span:hover {
+  text-decoration: underline;
+}
+
+/* Стили для контейнера с полем ввода кода и кнопкой */
+.code-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;  /* Добавляем отступ для предотвращения выхода за края */
+}

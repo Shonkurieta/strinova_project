@@ -1,0 +1,164 @@
+/* Навигационная панель */
+.nav-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* Логотип */
+.logo-image {
+    width: 100px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-right: 15px;
+}
+
+/* Навигационное меню */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-grow: 1;
+    margin: 10px 0;
+}
+
+nav a {
+    color: lightgray;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 0 8px;
+    font-size: 14px;
+    transition: all 0.3s;
+    padding: 5px 0;
+    white-space: nowrap;
+}
+
+/* Кнопка login */
+.auth-buttons {
+    margin-left: auto;
+    margin-right: 60px;
+}
+  
+.auth-buttons .login {
+    background-color: #FF5722;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 10px rgba(255, 87, 34, 0.3);
+}
+  
+.auth-buttons .login:hover {
+    background-color: white;
+    color: #FF5722;
+    transform: scale(1.05);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Фото профиля в навигационном меню */
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+    transition: all 0.3s;
+    object-position: center;
+    margin-right: 10px;
+}
+
+.profile-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Медиазапросы для адаптивности */
+
+/* Планшеты (768px - 1024px) */
+@media (max-width: 1024px) {
+    .nav-container {
+        padding: 10px 3%;
+    }
+    
+    .logo-image {
+        width: 90px;
+    }
+    
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+    
+    .auth-buttons .login {
+        padding: 4px 12px;
+        font-size: 13px;
+    }
+}
+
+/* Мобильные устройства (до 768px) */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        padding: 10px 5%;
+    }
+    
+    .logo {
+        margin-bottom: 10px;
+    }
+    
+    .logo-image {
+        width: 80px;
+        margin-right: 0;
+    }
+    
+    nav {
+        width: 100%;
+        margin: 10px 0;
+        order: 3;
+    }
+    
+    nav a {
+        font-size: 12px;
+        margin: 0 5px;
+        padding: 3px 0;
+    }
+    
+    nav a:not(:last-child)::after {
+        content: none;
+    }
+    
+    .auth-buttons {
+        margin: 10px 0 0;
+        width: 100%;
+        justify-content: center;
+        order: 2;
+    }
+    
+    .auth-buttons .login {
+        width: 100%;
+        max-width: 200px;
+        padding: 8px;
+    }
+}
+
+/* Очень маленькие экраны (до 480px) */
+@media (max-width: 480px) {
+    nav a {
+        font-size: 11px;
+        margin: 0 4px;
+    }
+    
+    .auth-buttons .login {
+        font-size: 12px;
+    }
+}

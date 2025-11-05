@@ -1,0 +1,150 @@
+body {
+  background-color: black;
+}
+
+/* Add to your Agents.css */
+.agents-container {
+  padding: 20px;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.agents-container h1 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.role-buttons {
+  margin-bottom: 20px;
+  margin-top: 50px;
+  background-color: #111;
+  padding: 10px 0;
+  z-index: 2;
+  border-radius: 8px;
+}
+  
+  .role-buttons {
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    padding: 10px 0;
+    z-index: 2;
+  }
+  
+  .role-buttons button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f0f0f0;
+  }
+  
+  .role-buttons button.active {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .agents-list {
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 10px;
+    padding-bottom: 60px;
+  }
+  
+  .agent-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    transition: box-shadow 0.3s ease;
+  }
+  
+  .agent-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .agent-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .agent-card:hover .agent-image {
+    transform: scale(1.05);
+  }
+  
+  .agent-footer {
+    padding: 8px;
+    background-color: white;
+    text-align: center;
+    border-top: 1px solid #eee;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .agent-card:hover .agent-footer {
+    background-color: orange;
+  }
+  
+  .agent-name {
+    font-size: 14px;
+    color: #666;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .agent-card:hover .agent-name {
+    color: white;
+  }
+  
+  /* Глобальные стили для корректного скроллинга */
+  /* Добавьте эти стили в index.css или в глобальный файл стилей */
+  html, body, #root {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+#root {
+    flex-grow: 1;
+}
+
+  
+  /* Медиа-запросы для адаптивности */
+  @media (max-width: 1200px) {
+    .agents-list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .agents-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .agents-list {
+      grid-template-columns: 1fr;
+    }
+  }
